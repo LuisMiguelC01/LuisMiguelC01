@@ -6,8 +6,8 @@
 
 📍 Santiago de Cali, Colombia · 🎯 Disponible para **prácticas profesionales** en desarrollo de software
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu.correo@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/luis-miguel-canchimbo)
+[![Email](https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luismiguelgomez455@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositorios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuisMiguelC01?tab=repositories)
 
 </div>
@@ -52,6 +52,6 @@
 
 | Proyecto | Descripción | Stack Principal | Enlaces |
 | :--- | :--- | :--- | :--- |
-| **💧 SIROD — Riego Inteligente IoT** | Plataforma móvil y web en tiempo real (`≤ 5 s`) conectada a **ESP32**, con motor autónomo de alertas de fugas sin electroválvulas, RBAC/DCU, calibración ADC remota, exportación CSV y asistente **Gemini IA**. | `React Native` `Expo` `Firebase RTDB` `ESP32` `MicroPython` `Gemini API` | [Código](https://github.com/LuisMiguelC01/sirod-riego-iot-app) · [Demo en Vivo](https://TU-URL-SIROD.web.app) |
+| **💧 SIROD — Riego Inteligente IoT** | Plataforma móvil y web en tiempo real (`≤ 5 s`) conectada a **ESP32**, con motor autónomo de alertas de fugas sin electroválvulas, RBAC/DCU, calibración ADC remota, exportación CSV y asistente **Gemini IA**. | `React Native` `Expo` `Firebase RTDB` `ESP32` `MicroPython` `Gemini API` | [Código](https://github.com/LuisMiguelC01/sirod-riego-iot-app) · [Demo en Vivo](https://sirod-iot.web.app/) |
 | **🛍️ Papelería Pilar — POS & IA Híbrida** | Sistema POS e inventario visual multiplataforma con transacciones atómicas (`writeBatch`), respaldo *offline*, Google Sign-In, escáner de códigos de barras y **IA híbrida** (1-NN local + Gemini). | `React Native` `Expo` `Firestore` `Firebase Auth` `Gemini API` `AsyncStorage` | [Código](https://github.com/LuisMiguelC01/papeleria-pilar-app) · [Demo en Vivo](https://papeleria-pilar.web.app) |
 | **👩‍🔬 Red de Mujeres en la Ciencia** | Portal web institucional responsivo desplegado en el servidor de la **UNIAJC** para 5 universidades aliadas, con galería de testimonios en formato *reel* 9:16, modales interactivos y accesibilidad web. | `HTML5` `CSS3` `Bootstrap 5` `GitHub Pages` | [Código](https://github.com/LuisMiguelC01/red-mujeres-ciencia) · [Sitio Oficial](https://cygnus.uniajc.edu.co/red-de-mujeres-en-la-ciencia/) |
